@@ -1,0 +1,12 @@
+{
+  "id": "ScorePreview",
+  "name": "Score Preview",
+  "display_name": "Score Preview",
+  "author": ["dobrodeetel"],
+  "description": "Shows how many points the selected cards will score before you press Play. It runs the game's own scoring on a throwaway copy of the table, so every joker counts, modded ones too, along with card order, retriggers, held cards and DNA copies. Settings are in this mod's Config tab.",
+  "prefix": "spreview",
+  "main_file": "ScorePreview.lua",
+  "priority": 0,
+  "badge_colour": "4BC292",
+  "version": "1.0.0"
+}
